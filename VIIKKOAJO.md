@@ -24,6 +24,7 @@ Ajastettu tehtävä tekee nämä vaiheet joka maanantai. Samat vaiheet voi tehd�
 - Kirjoitussäännöt: aiherivi 30–50 merkkiä (n. 42), esikatseluteksti 80–100 merkkiä ja täydentää aiheriviä; tärkein ensin; sinä-puhuttelu; kappaleet 2–3 virkettä; yksi pää-CTA (verbi + hyöty); P.S.-rivi; ei CAPSia, huutomerkkejä eikä roskapostisanoja; päivämäärät muodossa 16.11.; kiire ja niukkuus vain todellisina; alt-teksti kertoo myös kuvan tekstin.
 
 ## 5. Rakenna ja tarkasta
+- Pohja (`tyokalut/pohja.html.j2`) on rakennettu Driven Custobar-kirjemoduulien päälle. Älä poista moduulien `cb-module`-luokkia tai `data-generator-module-*`-attribuutteja.
 ```
 python3 tyokalut/rakenna.py kirjeet/VVVV-vkNN
 ```

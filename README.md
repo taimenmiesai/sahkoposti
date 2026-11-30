@@ -12,16 +12,22 @@ Selaussivu: https://taimenmiesai.github.io/sahkoposti/ – kirje näkyy kuvana (
 ## Rakenne
 ```
 asetukset.json            lähettäjä, footerin tiedot, Custobar-linkit, värit
-tyokalut/pohja.html.j2    sähköpostipohja (600 px, taulukot, inline-tyylit, bulletproof-nappi)
+tyokalut/pohja.html.j2    sähköpostipohja Driven Custobar-kirjemoduulien päälle (790 px, cb-module-lohkot)
 tyokalut/rakenna.py       rakentaa kirjeen, kuvat, tekstiversion, tarkastukset ja kuvakaappaukset
 kirjeet/index.json        arkisto
 kirjeet/VVVV-vkNN/        sisalto.json + rakennetut tiedostot
 VIIKKOAJO.md              viikoittaisen ajon ohje
 ```
 
+## Custobar-moduulit
+Pohja käyttää Driven uutiskirjepohjien kansion Custobar-moduuleja (Header, Text, Title, Hero image, Title + text + button, Line divider, Product × 2, Footer). Moduulien `cb-module`-rakenne, luokat ja `data-generator-module-*`-attribuutit on säilytetty, jotta Custobarin editori tunnistaa lohkot. Custobarin tagit:
+- `--weblink--` avaa selaimessa
+- `--unsubscribe_link--` peruutuslinkki
+- `--first_name--` etunimi
+
 ## Ennen ensimmäistä lähetystä
-1. Vaihda `asetukset.json`-tiedostoon Custobarin peruutus- ja tilausasetustagit sekä tietosuojaselosteen osoite (`CUSTOBAR_`-paikkamerkit). Tarkastus varoittaa, kunnes ne on vaihdettu.
-2. Halutessasi lisää etunimitagi kenttään `etunimi_tagi` (tervehdys ”Hei {tagi}!”).
+1. Lisää `asetukset.json`-tiedostoon tietosuojaselosteen osoite (`CUSTOBAR_TIETOSUOJASELOSTE`) ja halutessasi tilausasetussivun osoite.
+2. Tarkista testilähetyksellä, miltä tervehdys näyttää, jos etunimi puuttuu.
 3. Lähetä testikirje itsellesi (Gmail, Outlook, Apple Mail, myös tumma tila).
 
 ## Tarkastukset

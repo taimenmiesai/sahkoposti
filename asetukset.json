@@ -1,5 +1,5 @@
 {
-  "_ohje": "Kirjeen pysyvät asetukset. Vaihda CUSTOBAR_-alkuiset arvot Custobarin omiin tageihin ennen ensimmäistä lähetystä. Tarkastus varoittaa, kunnes ne on vaihdettu.",
+  "_ohje": "Kirjeen pysyvät asetukset. Custobarin tagit ovat Driven kirjemoduuleista: --weblink-- (avaa selaimessa), --unsubscribe_link-- (peruutus) ja --first_name-- (etunimi). Vaihda CUSTOBAR_-alkuiset arvot oikeiksi ennen ensimmäistä lähetystä; tyhjä arvo jättää linkin pois.",
   "julkaisu_url": "https://taimenmiesai.github.io/sahkoposti",
   "sivusto_url": "https://lohiai.wordpress.com",
   "brandi": "LohiAI",
@@ -11,19 +11,31 @@
   "yritys": "Juha Salonen · LohiAI",
   "postiosoite": "Vantaa",
   "tilauksen_syy": "Saat tämän viestin, koska olet tilannut LohiAI-uutiskirjeen.",
-  "peruutus_url": "CUSTOBAR_PERUUTUSLINKKI",
-  "asetukset_url": "CUSTOBAR_TILAUSASETUKSET",
+  "peruutus_url": "--unsubscribe_link--",
+  "asetukset_url": "",
   "tietosuoja_url": "CUSTOBAR_TIETOSUOJASELOSTE",
-  "etunimi_tagi": "",
+  "etunimi_tagi": "--first_name--",
   "utm": {
     "utm_source": "uutiskirje",
     "utm_medium": "email"
   },
   "some": [
-    {"nimi": "LinkedIn", "url": "https://www.linkedin.com/in/juha-salonen-97bb3544/"},
-    {"nimi": "Instagram", "url": "https://www.instagram.com/taimenmies/"},
-    {"nimi": "TikTok", "url": "https://www.tiktok.com/@taimenmies"},
-    {"nimi": "Blogi", "url": "https://taimenmies.blogspot.com"}
+    {
+      "nimi": "LinkedIn",
+      "url": "https://www.linkedin.com/in/juha-salonen-97bb3544/"
+    },
+    {
+      "nimi": "Instagram",
+      "url": "https://www.instagram.com/taimenmies/"
+    },
+    {
+      "nimi": "TikTok",
+      "url": "https://www.tiktok.com/@taimenmies"
+    },
+    {
+      "nimi": "Blogi",
+      "url": "https://taimenmies.blogspot.com"
+    }
   ],
   "varit": {
     "tumma": "#21231E",

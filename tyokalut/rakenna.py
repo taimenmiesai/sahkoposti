@@ -150,14 +150,21 @@ def tarkasta(kansio, k, a, html_koodi, teksti):
     # Linkit
     hrefit = re.findall(r'href="([^"]+)"', html_koodi)
     huonot = [h for h in hrefit if not (h.startswith("https://") or h.startswith("mailto:")
-                                        or h.startswith("CUSTOBAR_") or h.startswith("{{"))]
+                                        or h.startswith("CUSTOBAR_") or re.fullmatch(r"--[a-z_]+--", h))]
     lisaa("ok" if not huonot else "virhe", "Linkit", "Linkit ovat https- tai mailto-muotoisia",
           f"{len(hrefit)} linkkiä" + (f", korjaa: {huonot}" if huonot else ""))
     omat = [h for h in hrefit if h.startswith(a["sivusto_url"])]
     ilman_utm = [h for h in omat if "utm_campaign=" not in h]
     lisaa("ok" if not ilman_utm else "varoitus", "Mittaus", "UTM-seuranta omissa linkeissä",
           f"{len(omat) - len(ilman_utm)}/{len(omat)} linkissä utm_campaign={k['id']}")
-    lisaa("ok" if "Näytä selaimessa" in html_koodi else "virhe", "Rakenne", "Näytä selaimessa -linkki", "Ylhäällä")
+    lisaa("ok" if 'href="--weblink--"' in html_koodi else "virhe", "Rakenne", "Avaa selaimessa -linkki",
+          "Ylhäällä, Custobarin tagi --weblink--")
+    moduulit = re.findall(r'data-generator-module-title="([^"]+)"', html_koodi)
+    lisaa("ok" if moduulit and len(re.findall(r'class="cb-module[ "]', html_koodi)) == len(moduulit) else "virhe", "Rakenne",
+          "Custobar-kirjemoduulit (Drive)", f"{len(moduulit)} moduulia: " + ", ".join(dict.fromkeys(moduulit)))
+    if a.get("etunimi_tagi"):
+        lisaa("varoitus", "Rakenne", "Etunimen varmistus",
+              f"Tervehdys käyttää tagia {a['etunimi_tagi']} – tarkista Custobarin testilähetyksellä, miltä kirje näyttää, jos etunimi puuttuu")
 
     # Linkkien värikontrastit
     c = a["varit"]
@@ -182,7 +189,9 @@ def tarkasta(kansio, k, a, html_koodi, teksti):
                         ("asetukset_url", "Tilausasetukset (preference center)"),
                         ("tietosuoja_url", "Linkki tietosuojaselosteeseen")]:
         arvo = a[avain]
-        if arvo.startswith("CUSTOBAR_"):
+        if not arvo:
+            lisaa("varoitus", "Lainsäädäntö", nimi, "Ei käytössä – lisää asetukset.json-tiedostoon, jos Custobarissa on tähän tagi tai sivu")
+        elif arvo.startswith("CUSTOBAR_"):
             lisaa("varoitus", "Lainsäädäntö", nimi,
                   f"Paikkamerkki {arvo} – vaihda asetukset.json-tiedostoon Custobarin tagi tai osoite")
         else:
@@ -232,7 +241,7 @@ def kuvakaappaus(kansio, html_koodi, julkaisu_kansio_url):
     tmp.write_text(paikallinen, encoding="utf-8")
     with sync_playwright() as pw:
         selain = pw.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
-        for nimi, leveys, skaala in [("kirje.png", 680, 2), ("kirje-mobiili.png", 390, 2)]:
+        for nimi, leveys, skaala in [("kirje.png", 860, 1.6), ("kirje-mobiili.png", 390, 2)]:
             sivu = selain.new_page(viewport={"width": leveys, "height": 800}, device_scale_factor=skaala)
             sivu.goto(tmp.resolve().as_uri())
             sivu.wait_for_load_state("networkidle")
@@ -264,8 +273,8 @@ def rakenna(kansio):
 
     laskuri = {"n": 0}
 
-    def linkki(url):
-        return lisaa_utm(url, a, kampanja)
+    def linkki(url, sisalto=None):
+        return lisaa_utm(url, a, kampanja, sisalto)
 
     env = Environment(loader=FileSystemLoader(TYOKALUT), autoescape=True,
                       trim_blocks=True, lstrip_blocks=True)
@@ -283,7 +292,7 @@ def rakenna(kansio):
     rivit = [f"{a['brandi']} – viikkokirje {k['viikko']}/{k['vuosi']}",
              f"Näytä selaimessa: {kansio_url}/kirje.html", "",
              p["ylaotsikko"].upper(), p["otsikko"], "",
-             "Hei! " + md_teksti(p["ingressi"]), ""]
+             (f"Hei {a['etunimi_tagi']}! " if a.get("etunimi_tagi") else "Hei! ") + md_teksti(p["ingressi"]), ""]
     rivit += [md_teksti(x) + "\n" for x in p["kappaleet"]]
     if p.get("lista"):
         rivit.append(p["lista_otsikko"])
@@ -299,8 +308,8 @@ def rakenna(kansio):
         rivit += ["P.S. " + re.sub(r"\[(.+?)\]\((.+?)\)", lambda m: f"{m.group(1)}: {linkki(m.group(2))}", k["ps"].replace("**", "")), ""]
     rivit += ["-" * 40, a["tilauksen_syy"],
               f"Peru tilaus: {a['peruutus_url']}",
-              f"Muokkaa tilausasetuksia: {a['asetukset_url']}",
-              f"Tietosuojaseloste: {a['tietosuoja_url']}",
+              *([f"Muokkaa tilausasetuksia: {a['asetukset_url']}"] if a["asetukset_url"] else []),
+              *([f"Tietosuojaseloste: {a['tietosuoja_url']}"] if a["tietosuoja_url"] else []),
               f"{a['yritys']} · {a['postiosoite']} · {a['yhteys_email']}"]
     teksti = "\n".join(rivit)
     (kansio / "kirje.txt").write_text(teksti, encoding="utf-8")

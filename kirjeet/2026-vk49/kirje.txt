@@ -4,7 +4,7 @@ Näytä selaimessa: https://taimenmiesai.github.io/sahkoposti/kirjeet/2026-vk49/
 AIKAJANA · VAIHE 13
 Sivusto Googlen hakuun
 
-Hei! Tällä viikolla kerron, miten LohiAI-sivusto saatiin Googlen hakuun ja miten näen nyt, millä hauilla sivustolle tullaan.
+Hei --first_name--! Tällä viikolla kerron, miten LohiAI-sivusto saatiin Googlen hakuun ja miten näen nyt, millä hauilla sivustolle tullaan.
 
 Kytkimme sivuston Google Search Consoleen (https://search.google.com/search-console/about). Claude teki kytkennän selaimen kautta muutamassa minuutissa, ilman koodia tai maksullista pakettia.
 
@@ -37,7 +37,6 @@ P.S. Sivutarkastaja kertoo nyt myös, löytyykö sivu hakukoneista ja tekoälyje
 
 ----------------------------------------
 Saat tämän viestin, koska olet tilannut LohiAI-uutiskirjeen.
-Peru tilaus: CUSTOBAR_PERUUTUSLINKKI
-Muokkaa tilausasetuksia: CUSTOBAR_TILAUSASETUKSET
+Peru tilaus: --unsubscribe_link--
 Tietosuojaseloste: CUSTOBAR_TIETOSUOJASELOSTE
 Juha Salonen · LohiAI · Vantaa · taimenmies@gmail.com

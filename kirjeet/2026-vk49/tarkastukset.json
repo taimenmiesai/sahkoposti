@@ -1,6 +1,6 @@
 {
   "yhteenveto": {
-    "ok": 31,
+    "ok": 33,
     "varoitus": 3,
     "virhe": 0
   },
@@ -33,7 +33,7 @@
       "tila": "ok",
       "ryhma": "Tekniikka",
       "nimi": "HTML:n koko (Gmailin 102 kt raja)",
-      "tieto": "17.7 kt"
+      "tieto": "29.3 kt"
     },
     {
       "tila": "ok",
@@ -57,7 +57,7 @@
       "tila": "ok",
       "ryhma": "Toimitettavuus",
       "nimi": "Kuva/teksti-tasapaino",
-      "tieto": "243 sanaa tekstiä, 3 kuvaa"
+      "tieto": "241 sanaa tekstiä, 3 kuvaa"
     },
     {
       "tila": "ok",
@@ -75,19 +75,31 @@
       "tila": "ok",
       "ryhma": "Linkit",
       "nimi": "Linkit ovat https- tai mailto-muotoisia",
-      "tieto": "25 linkkiä"
+      "tieto": "21 linkkiä"
     },
     {
       "tila": "ok",
       "ryhma": "Mittaus",
       "nimi": "UTM-seuranta omissa linkeissä",
-      "tieto": "14/14 linkissä utm_campaign=2026-vk49"
+      "tieto": "11/11 linkissä utm_campaign=2026-vk49"
     },
     {
       "tila": "ok",
       "ryhma": "Rakenne",
-      "nimi": "Näytä selaimessa -linkki",
-      "tieto": "Ylhäällä"
+      "nimi": "Avaa selaimessa -linkki",
+      "tieto": "Ylhäällä, Custobarin tagi --weblink--"
+    },
+    {
+      "tila": "ok",
+      "ryhma": "Rakenne",
+      "nimi": "Custobar-kirjemoduulit (Drive)",
+      "tieto": "11 moduulia: Header, Text, Title, Hero image, Title + text + button, Line divider, Product × 2, Footer"
+    },
+    {
+      "tila": "varoitus",
+      "ryhma": "Rakenne",
+      "nimi": "Etunimen varmistus",
+      "tieto": "Tervehdys käyttää tagia --first_name-- – tarkista Custobarin testilähetyksellä, miltä kirje näyttää, jos etunimi puuttuu"
     },
     {
       "tila": "ok",
@@ -144,16 +156,16 @@
       "tieto": "Leipätekstin linkit alleviivattu, tieto ei pelkän värin varassa, ei puna-vihreää"
     },
     {
-      "tila": "varoitus",
+      "tila": "ok",
       "ryhma": "Lainsäädäntö",
       "nimi": "Maksuton peruutuslinkki",
-      "tieto": "Paikkamerkki CUSTOBAR_PERUUTUSLINKKI – vaihda asetukset.json-tiedostoon Custobarin tagi tai osoite"
+      "tieto": "--unsubscribe_link--"
     },
     {
       "tila": "varoitus",
       "ryhma": "Lainsäädäntö",
       "nimi": "Tilausasetukset (preference center)",
-      "tieto": "Paikkamerkki CUSTOBAR_TILAUSASETUKSET – vaihda asetukset.json-tiedostoon Custobarin tagi tai osoite"
+      "tieto": "Ei käytössä – lisää asetukset.json-tiedostoon, jos Custobarissa on tähän tagi tai sivu"
     },
     {
       "tila": "varoitus",
