@@ -10,7 +10,8 @@ Ajastettu tehtävä tekee nämä vaiheet joka maanantai. Samat vaiheet voi tehd�
 
 ## 2. Hae aiheen sisältö WordPressistä
 - Sivusto `lohiai.wordpress.com`. Aikajana on etusivu (sivu id 6), vaiheet ovat ankkureina `#vaihe-N`.
-- Tunnista kuvan aihe tiedostonimestä ja kuvan tekstistä, ja etsi vastaava vaihe tai sivu (esim. `search-console` → vaihe 13, `liitannaiset` → `/liitannaiset/`).
+- Uudet mainoskuvat tekee Metamainonta-simulaattori (repo `taimenmiesai/metamainonta`). Sen `data/series.json` kertoo sarjan id:n (= tiedostonimen alku), ydinviestin ja lähteen (`source.url`, `source.section`). Käytä sitä, kun sarja löytyy sieltä.
+- Muuten tunnista kuvan aihe tiedostonimestä ja kuvan tekstistä, ja etsi vastaava vaihe tai sivu (esim. `search-console` → vaihe 13, `liitannaiset` → `/liitannaiset/`).
 - Pääjutun sisältö: kuvan viesti + vaiheen teksti, vaiheet ja ”Mitä saavutetaan” -osio. Älä keksi mitään, mitä sivulla ei sanota.
 
 ## 3. Valitse kaksi ”Lue lisää” -nostoa
