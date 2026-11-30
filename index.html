@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LohiAI – viikkokirjeet</title>
+<meta name="description" content="LohiAI-viikkokirjeet: kirje kuvana, HTML-koodi Custobariin yhdellä painalluksella ja tarkastukset.">
+<meta name="robots" content="noindex">
+<style>
+  :root{--tumma:#21231E;--teksti:#3D3D3D;--harmaa:#656565;--oranssi:#F57C00;--oranssi-tumma:#B35600;--oranssi-vaalea:#FFB74D;--lammin:#FFF6EB;--reuna:#EBEBF3;--pohja:#F7F7F4;--ok:#1E6B3A;--varo:#8A5300;--virhe:#B3261E}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Helvetica,Arial,sans-serif;color:var(--tumma);background:var(--pohja);line-height:1.5}
+  a{color:var(--oranssi-tumma)}
+  .ribboni{background:var(--oranssi);color:var(--tumma);text-align:center;font-weight:800;padding:10px 16px;font-size:.95rem}
+  header{background:#fff;border-bottom:1px solid var(--reuna)}
+  .sisa{max-width:1240px;margin:0 auto;padding:0 20px}
+  .ylapalkki{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
+  .brandi{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tumma)}
+  .piste{width:16px;height:16px;border-radius:50%;background:var(--oranssi);flex:none}
+  .brandi b{font-size:20px;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.15}
+  .brandi small{color:var(--harmaa);font-size:12.5px}
+  nav a{color:var(--tumma);font-weight:600;text-decoration:none;margin-left:22px}
+  nav a:hover{text-decoration:underline}
+  main{max-width:1240px;margin:0 auto;padding:32px 20px 56px}
+  .ylaots{color:var(--oranssi-tumma);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin:0}
+  h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.15;margin:6px 0 8px}
+  .ingressi{color:var(--teksti);max-width:720px;margin:0 0 24px}
+  .asettelu{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);gap:28px;align-items:start}
+  @media (max-width:980px){.asettelu{grid-template-columns:1fr}}
+  .kortti{background:#fff;border:1px solid var(--reuna);border-radius:14px;padding:20px}
+  .toiminnot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+  button,.nappi{font:inherit;font-weight:700;border-radius:8px;cursor:pointer;min-height:44px;padding:10px 18px;border:2px solid var(--oranssi-tumma);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+  .paa{background:var(--oranssi-tumma);color:#fff}
+  .paa:hover{background:#8F4500;border-color:#8F4500}
+  .toissa{background:#fff;color:var(--oranssi-tumma)}
+  .toissa:hover{background:var(--lammin)}
+  button:focus-visible,.nappi:focus-visible,a:focus-visible{outline:3px solid var(--tumma);outline-offset:2px}
+  .valitsin{display:inline-flex;border:1px solid var(--reuna);border-radius:999px;padding:3px;background:var(--pohja);margin-left:auto}
+  .valitsin button{border:0;min-height:36px;padding:6px 14px;border-radius:999px;background:transparent;color:var(--teksti);font-weight:600}
+  .valitsin button[aria-pressed="true"]{background:var(--tumma);color:#fff}
+  .kirjekuva{background:#F4F4F4;border-radius:10px;padding:12px;text-align:center}
+  .kirjekuva img{max-width:100%;height:auto;display:inline-block;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.08)}
+  .kirjekuva.mobiili img{max-width:390px;width:100%}
+  .tila{min-height:1.5em;font-weight:700;color:var(--ok);margin:8px 0 0}
+  .meta dt{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--harmaa);margin-top:14px}
+  .meta dd{margin:4px 0 0;display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+  .meta dd span{font-weight:600}
+  .meta dd button{min-height:36px;padding:4px 12px;font-size:.85rem;flex:none}
+  .laskuri{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+  .merkki{border-radius:999px;padding:4px 12px;font-weight:700;font-size:.85rem}
+  .m-ok{background:#E3F1E7;color:var(--ok)} .m-varoitus{background:#FCEFD9;color:var(--varo)} .m-virhe{background:#FBE4E2;color:var(--virhe)}
+  .tarkastukset{list-style:none;padding:0;margin:0}
+  .tarkastukset li{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;padding:9px 0;border-top:1px solid var(--reuna);font-size:.92rem}
+  .tarkastukset .ikoni{font-weight:800;width:5.5em}
+  .tarkastukset small{grid-column:2;color:var(--teksti)}
+  .i-ok{color:var(--ok)} .i-varoitus{color:var(--varo)} .i-virhe{color:var(--virhe)}
+  details summary{cursor:pointer;font-weight:700;color:var(--oranssi-tumma);margin-top:12px}
+  .arkisto{list-style:none;padding:0;margin:0}
+  .arkisto li{border-top:1px solid var(--reuna)}
+  .arkisto a{display:block;padding:10px 0;text-decoration:none;color:var(--tumma)}
+  .arkisto a[aria-current="true"]{font-weight:800}
+  .arkisto a small{display:block;color:var(--harmaa)}
+  h2{font-size:1.2rem;margin:0 0 8px}
+  .sivu{display:grid;gap:20px}
+  footer{background:var(--tumma);color:#FAFFF7;padding:36px 20px}
+  footer .sisa{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;border-left:6px solid var(--oranssi);padding-left:20px}
+  footer p{margin:0}
+  footer .ots{color:var(--oranssi-vaalea);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+  footer a{color:var(--oranssi-vaalea)}
+  .piilo{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<div class="ribboni">🤖 Tämä sivusto ja kirjeet on tehty tekoälyn kanssa</div>
+<header>
+  <div class="sisa ylapalkki">
+    <a class="brandi" href="https://lohiai.wordpress.com/"><span class="piste" aria-hidden="true"></span><span><b>LohiAI</b><small>Viikkokirjeet · tekoälymatka 14.11.2026 alkaen</small></span></a>
+    <nav aria-label="Päävalikko"><a href="https://lohiai.wordpress.com/">Aikajana</a><a href="https://lohiai.wordpress.com/projektit/">Projektit</a><a href="https://lohiai.wordpress.com/liitannaiset/">Liitännäiset</a><a href="https://lohiai.wordpress.com/minusta/">Minusta</a></nav>
+  </div>
+</header>
+
+<main>
+  <p class="ylaots" id="viikko">Viikkokirje</p>
+  <h1 id="otsikko">Ladataan…</h1>
+  <p class="ingressi">Kirje syntyy kerran viikossa: pääkuva tulee Driven Metamainonta-kansion 1200×628-mainoskuvasta ja sisältö LohiAI-sivustolta. Kopioi HTML-koodi ja liitä se Custobariin.</p>
+
+  <div class="asettelu">
+    <section class="kortti" aria-labelledby="otsikko">
+      <div class="toiminnot">
+        <button class="paa" id="kopioi" type="button">Kopioi HTML-koodi</button>
+        <a class="nappi toissa" id="avaa" href="#" target="_blank" rel="noopener">Avaa HTML-versio</a>
+        <div class="valitsin" role="group" aria-label="Esikatselun koko">
+          <button type="button" id="b-tyopoyta" aria-pressed="true">Työpöytä</button>
+          <button type="button" id="b-mobiili" aria-pressed="false">Mobiili</button>
+        </div>
+      </div>
+      <p class="tila" id="tila" role="status" aria-live="polite"></p>
+      <div class="kirjekuva" id="kuvalaatikko"><img id="kuva" alt="" width="680"></div>
+    </section>
+
+    <div class="sivu">
+      <section class="kortti" aria-labelledby="h-tiedot">
+        <h2 id="h-tiedot">Lähetystiedot</h2>
+        <dl class="meta">
+          <dt>Aiherivi</dt><dd><span id="aiherivi"></span><button type="button" class="toissa" data-kopioi="aiherivi">Kopioi</button></dd>
+          <dt>Esikatseluteksti</dt><dd><span id="preheader"></span><button type="button" class="toissa" data-kopioi="preheader">Kopioi</button></dd>
+          <dt>Lähettäjä</dt><dd><span id="lahettaja"></span></dd>
+          <dt>Tekstiversio</dt><dd><span><a id="txt" href="#" target="_blank" rel="noopener">kirje.txt</a></span><button type="button" class="toissa" id="kopioi-txt">Kopioi</button></dd>
+        </dl>
+      </section>
+
+      <section class="kortti" aria-labelledby="h-tark">
+        <h2 id="h-tark">Tarkastukset</h2>
+        <div class="laskuri" id="laskuri"></div>
+        <ul class="tarkastukset" id="huomiot"></ul>
+        <details><summary>Näytä kaikki tarkastukset</summary><ul class="tarkastukset" id="kaikki"></ul></details>
+      </section>
+
+      <section class="kortti" aria-labelledby="h-ark">
+        <h2 id="h-ark">Arkisto</h2>
+        <ul class="arkisto" id="arkisto"></ul>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="sisa">
+    <div><p class="ots">LohiAI · Juha Salonen</p><p>Tehdään asiakkuuksista kasvua – yhdessä. <a href="mailto:taimenmies@gmail.com">taimenmies@gmail.com</a></p></div>
+    <p><a href="https://lohiai.wordpress.com/">Aikajana</a> · <a href="https://github.com/taimenmiesai/sahkoposti">GitHub</a></p>
+  </div>
+</footer>
+
+<textarea class="piilo" id="leike" aria-hidden="true" tabindex="-1"></textarea>
+<script>
+(async function(){
+  const $ = id => document.getElementById(id);
+  const tila = msg => { $('tila').textContent = msg; clearTimeout(tila.t); tila.t = setTimeout(()=>$('tila').textContent='', 4000); };
+  async function kopioi(teksti, mika){
+    try { await navigator.clipboard.writeText(teksti); }
+    catch(e){ const t=$('leike'); t.value=teksti; t.select(); document.execCommand('copy'); }
+    tila(mika + ' kopioitu leikepöydälle.');
+  }
+  let arkisto;
+  try { arkisto = await (await fetch('kirjeet/index.json', {cache:'no-store'})).json(); }
+  catch(e){ $('otsikko').textContent = 'Arkistoa ei saatu ladattua'; return; }
+  const kirjeet = arkisto.kirjeet;
+  const id = new URLSearchParams(location.search).get('kirje') || kirjeet[0].id;
+  const k = kirjeet.find(x => x.id === id) || kirjeet[0];
+  const kansio = 'kirjeet/' + k.id + '/';
+
+  $('viikko').textContent = 'Viikkokirje ' + k.viikko + '/' + k.vuosi;
+  $('otsikko').textContent = k.otsikko;
+  document.title = 'LohiAI – viikkokirje ' + k.viikko + ': ' + k.otsikko;
+  $('aiherivi').textContent = k.aiherivi;
+  $('preheader').textContent = k.preheader;
+  $('lahettaja').textContent = k.lahettaja;
+  $('avaa').href = kansio + 'kirje.html';
+  $('txt').href = kansio + 'kirje.txt';
+  $('kuva').alt = 'Kuva viikkokirjeestä ' + k.viikko + ': ' + k.otsikko + '. Koko teksti löytyy HTML- ja tekstiversiosta.';
+
+  function nayta(mobiili){
+    $('kuva').src = kansio + (mobiili ? 'kirje-mobiili.png' : 'kirje.png');
+    $('kuvalaatikko').classList.toggle('mobiili', mobiili);
+    $('b-tyopoyta').setAttribute('aria-pressed', !mobiili);
+    $('b-mobiili').setAttribute('aria-pressed', mobiili);
+  }
+  $('b-tyopoyta').onclick = () => nayta(false);
+  $('b-mobiili').onclick = () => nayta(true);
+  nayta(false);
+
+  $('kopioi').onclick = async () => {
+    const html = await (await fetch(kansio + 'kirje.html', {cache:'no-store'})).text();
+    kopioi(html, 'HTML-koodi (' + Math.round(new Blob([html]).size/1024) + ' kt)');
+  };
+  $('kopioi-txt').onclick = async () => kopioi(await (await fetch(kansio + 'kirje.txt', {cache:'no-store'})).text(), 'Tekstiversio');
+  document.querySelectorAll('[data-kopioi]').forEach(b => b.onclick = () => kopioi($(b.dataset.kopioi).textContent, b.dataset.kopioi === 'aiherivi' ? 'Aiherivi' : 'Esikatseluteksti'));
+
+  const t = await (await fetch(kansio + 'tarkastukset.json', {cache:'no-store'})).json();
+  const nimet = {ok:'OK', varoitus:'Huomio', virhe:'Virhe'};
+  $('laskuri').innerHTML = ['ok','varoitus','virhe'].map(s => `<span class="merkki m-${s}">${nimet[s]}: ${t.yhteenveto[s]}</span>`).join('');
+  const rivi = x => { const li=document.createElement('li'); li.innerHTML=`<span class="ikoni i-${x.tila}">${nimet[x.tila]}</span><span></span><small></small>`; li.children[1].textContent=x.nimi; li.children[2].textContent=x.tieto; return li; };
+  t.tarkastukset.filter(x => x.tila !== 'ok').forEach(x => $('huomiot').appendChild(rivi(x)));
+  if (!$('huomiot').children.length) $('huomiot').innerHTML = '<li><span class="ikoni i-ok">OK</span><span>Kaikki tarkastukset kunnossa</span></li>';
+  t.tarkastukset.forEach(x => $('kaikki').appendChild(rivi(x)));
+
+  kirjeet.forEach(x => {
+    const li = document.createElement('li'), a = document.createElement('a');
+    a.href = '?kirje=' + x.id; if (x.id === k.id) a.setAttribute('aria-current','true');
+    a.textContent = 'Viikko ' + x.viikko + '/' + x.vuosi + ': ' + x.otsikko;
+    const s = document.createElement('small'); s.textContent = x.aiherivi; a.appendChild(s);
+    li.appendChild(a); $('arkisto').appendChild(li);
+  });
+})();
+</script>
+</body>
+</html>

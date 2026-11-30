@@ -1,0 +1,24 @@
+{
+  "kirjeet": [
+    {
+      "id": "2026-vk49",
+      "vuosi": 2026,
+      "viikko": 49,
+      "luotu": "2026-11-30",
+      "aiherivi": "Näe, millä hauilla sivullesi tullaan",
+      "preheader": "Kytkimme sivuston Search Consoleen muutamassa minuutissa – ilman koodia ja maksullista pakettia.",
+      "otsikko": "Sivusto Googlen hakuun",
+      "lahettaja": "Juha / LohiAI <taimenmies@gmail.com>",
+      "drive_kuvat": [
+        "2026-11-29-search-console_facebook-1200x628.png",
+        "2026-11-29-sivutarkastaja_facebook-1200x628.png",
+        "2026-11-29-liitannaiset_facebook-1200x628.png"
+      ],
+      "yhteenveto": {
+        "ok": 31,
+        "varoitus": 3,
+        "virhe": 0
+      }
+    }
+  ]
+}
