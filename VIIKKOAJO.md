@@ -2,6 +2,9 @@
 
 Ajastettu tehtävä tekee nämä vaiheet joka maanantai. Samat vaiheet voi tehdä myös käsin pyytämällä Claudea: ”Tee tämän viikon LohiAI-kirje”.
 
+## 0. Onko tämän viikon kirje jo tehty?
+- Jos kansio `kirjeet/VVVV-vkNN/` (kuluva ISO-viikko) on jo olemassa, älä tee uutta kirjettä äläkä korvaa sitä. Aja vain `python3 tyokalut/rakenna.py` sille, jos pohja on muuttunut, ja raportoi, että viikon kirje on valmiina.
+
 ## 1. Valitse pääkuva
 - Google Drive → kansio **Metamainonta** (id `1-lb2w2Yt6C6BorRkq0vp896dDee10oi-`).
 - Ehdokkaat: kuvat, joiden nimessä on `_facebook-1200x628` (koko 1200×628).

@@ -1,6 +1,26 @@
 {
   "kirjeet": [
     {
+      "id": "2026-vk50",
+      "vuosi": 2026,
+      "viikko": 50,
+      "luotu": "2026-11-30",
+      "aiherivi": "Tekoäly, joka ei vain neuvo vaan tekee",
+      "preheader": "Liitännäiset kytkevät Clauden Gmailiin, Driveen ja WordPressiin – kaaviot näyttävät, mitä kulkee.",
+      "otsikko": "Tekoälyn kädet ja jalat",
+      "lahettaja": "Juha / LohiAI <taimenmies@gmail.com>",
+      "drive_kuvat": [
+        "2026-11-29-liitannaiset_facebook-1200x628.png",
+        "2026-11-29-mainoskoneisto_facebook-1200x628.png",
+        "2026-11-29-sivutarkastaja_facebook-1200x628.png"
+      ],
+      "yhteenveto": {
+        "ok": 33,
+        "varoitus": 3,
+        "virhe": 0
+      }
+    },
+    {
       "id": "2026-vk49",
       "vuosi": 2026,
       "viikko": 49,

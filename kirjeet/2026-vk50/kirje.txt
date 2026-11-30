@@ -1,0 +1,44 @@
+LohiAI – viikkokirje 50/2026
+Näytä selaimessa: https://taimenmiesai.github.io/sahkoposti/kirjeet/2026-vk50/kirje.html
+
+LIITÄNNÄISET
+Tekoälyn kädet ja jalat
+
+Hei --first_name--! Tällä viikolla kerron, miten Claude ei vain neuvo vaan tekee: se lukee sähköpostia, muokkaa LohiAI-sivustoa ja hakee tiedostoja puolestani.
+
+Taustalla on MCP (Model Context Protocol) (https://modelcontextprotocol.io/), avoin standardi, jonka avulla tekoäly voi käyttää muita palveluita. Sitä voi verrata USB-liitäntään: kun palvelulla on MCP-liitäntä, tekoäly osaa käyttää sitä ilman erillistä räätälöintiä.
+
+Jokainen liitännäinen kytketään omilla tunnuksillani, ja minä päätän, mihin palveluihin Claude pääsee. Tärkeissä muutoksissa, kuten julkaisussa, Claude kysyy ensin lupaa.
+
+Näin se toimii
+1. Minä kerron suomeksi, mitä haluan.
+2. Claude ymmärtää pyynnön ja päättää, mitä työkalua tarvitaan.
+3. Liitännäinen välittää toimenpiteen palveluun turvallisesti, minun tunnuksillani.
+4. Palvelu, esimerkiksi WordPress, tallentaa muutoksen, ja näen tuloksen heti.
+
+Mitä hyötyä? Sivustoa, raportteja ja automaatioita voi rakentaa pelkästään kirjoittamalla, mitä haluaa. Kaaviot näyttävät, mitä tietoa Claude lukee kustakin palvelusta ja mitä se kirjoittaa sinne.
+
+Katso kaaviot: https://lohiai.wordpress.com/liitannaiset/?utm_source=uutiskirje&utm_medium=email&utm_campaign=2026-vk50
+
+----------------------------------------
+LUE LISÄÄ AIKAJANALTA
+
+Somemainonnan simulaattori
+Simulaattori näyttää, miten sivuston sisällöstä syntyy automaattisesti syötepostaus, kuvajulkaisu ja tarina.
+Katso, miten se toimii: https://lohiai.wordpress.com/?utm_source=uutiskirje&utm_medium=email&utm_campaign=2026-vk50#vaihe-16
+
+Sivutarkastaja oppii hakukoneet ja tekoälyt
+Tarkastus kertoo nyt myös, löytyykö sivu hakukoneista ja tekoälyjen vastauksista.
+Lue lisää: https://lohiai.wordpress.com/?utm_source=uutiskirje&utm_medium=email&utm_campaign=2026-vk50#vaihe-17
+
+----------------------------------------
+Mukavaa viikkoa,
+Juha
+
+P.S. Liitännäiset-sivulla on myös uusimmat kytkennät: Google Search Console, pilvipalvelin ja tietokanta. Katso uusimmat kytkennät: https://lohiai.wordpress.com/liitannaiset/?utm_source=uutiskirje&utm_medium=email&utm_campaign=2026-vk50.
+
+----------------------------------------
+Saat tämän viestin, koska olet tilannut LohiAI-uutiskirjeen.
+Peru tilaus: --unsubscribe_link--
+Tietosuojaseloste: CUSTOBAR_TIETOSUOJASELOSTE
+Juha Salonen · LohiAI · Vantaa · taimenmies@gmail.com

@@ -1,0 +1,57 @@
+{
+  "id": "2026-vk50",
+  "vuosi": 2026,
+  "viikko": 50,
+  "luotu": "2026-11-30",
+  "aiherivi": "Tekoäly, joka ei vain neuvo vaan tekee",
+  "preheader": "Liitännäiset kytkevät Clauden Gmailiin, Driveen ja WordPressiin – kaaviot näyttävät, mitä kulkee.",
+  "paajuttu": {
+    "lahdekuva": "lahde/liitannaiset_facebook-1200x628.png",
+    "drive_tiedosto": "2026-11-29-liitannaiset_facebook-1200x628.png",
+    "drive_id": "1N04Y9dZSB0kENyMgwGBi7kSo_D0ACn26",
+    "kuva_alt": "Piirroskuva: mies istuu kannettavan tietokoneen ääressä iltaisen järvimaiseman edessä, hymyilevä tietopilvi vieressään. Teksti: Clauden liitännäiset kaavioina – näe, mitä tietoa kulkee Clauden ja palveluiden välillä.",
+    "ylaotsikko": "Liitännäiset",
+    "otsikko": "Tekoälyn kädet ja jalat",
+    "ingressi": "Tällä viikolla kerron, miten Claude **ei vain neuvo vaan tekee**: se lukee sähköpostia, muokkaa LohiAI-sivustoa ja hakee tiedostoja puolestani.",
+    "kappaleet": [
+      "Taustalla on [MCP (Model Context Protocol)](https://modelcontextprotocol.io/), avoin standardi, jonka avulla tekoäly voi käyttää muita palveluita. Sitä voi verrata USB-liitäntään: kun palvelulla on MCP-liitäntä, tekoäly osaa käyttää sitä ilman erillistä räätälöintiä.",
+      "Jokainen liitännäinen kytketään omilla tunnuksillani, ja minä päätän, mihin palveluihin Claude pääsee. **Tärkeissä muutoksissa, kuten julkaisussa, Claude kysyy ensin lupaa.**"
+    ],
+    "lista_otsikko": "Näin se toimii",
+    "lista": [
+      "**Minä** kerron suomeksi, mitä haluan.",
+      "**Claude** ymmärtää pyynnön ja päättää, mitä työkalua tarvitaan.",
+      "**Liitännäinen** välittää toimenpiteen palveluun turvallisesti, minun tunnuksillani.",
+      "**Palvelu**, esimerkiksi WordPress, tallentaa muutoksen, ja näen tuloksen heti."
+    ],
+    "hyoty": "**Mitä hyötyä?** Sivustoa, raportteja ja automaatioita voi rakentaa pelkästään kirjoittamalla, mitä haluaa. Kaaviot näyttävät, mitä tietoa Claude lukee kustakin palvelusta ja mitä se kirjoittaa sinne.",
+    "cta_teksti": "Katso kaaviot",
+    "cta_url": "https://lohiai.wordpress.com/liitannaiset/"
+  },
+  "nostot_otsikko": "Lue lisää aikajanalta",
+  "nostot": [
+    {
+      "lahdekuva": "lahde/mainoskoneisto_facebook-1200x628.png",
+      "drive_tiedosto": "2026-11-29-mainoskoneisto_facebook-1200x628.png",
+      "drive_id": "1OnWJ4n8t--DbpWqiqJP3wQP02Hj3rwAA",
+      "kuva_alt": "Piirroskuva: mies istuu kivellä järven rannalla kahvikuppi kädessä, vieressä tietopilvi ja ympärillä leijuvia kirjekuoria, rattaita ja herätyskelloja.",
+      "ylaotsikko": "Vaihe 16 · Markkinoinnin automaatio",
+      "otsikko": "Somemainonnan simulaattori",
+      "teksti": "Simulaattori näyttää, miten sivuston sisällöstä syntyy automaattisesti syötepostaus, kuvajulkaisu ja tarina.",
+      "linkkiteksti": "Katso, miten se toimii",
+      "url": "https://lohiai.wordpress.com/#vaihe-16"
+    },
+    {
+      "lahdekuva": "lahde/sivutarkastaja_facebook-1200x628.png",
+      "drive_tiedosto": "2026-11-29-sivutarkastaja_facebook-1200x628.png",
+      "drive_id": "1QMnbjQ-kmlHfThNEXTJsJmikrox5yrnN",
+      "kuva_alt": "Piirroskuva: mies seisoo verstaassa kannettava tietokone ja työkalulaatikko käsissään, tietopilvi leijuu vieressä.",
+      "ylaotsikko": "Vaihe 17 · SEO ja GEO",
+      "otsikko": "Sivutarkastaja oppii hakukoneet ja tekoälyt",
+      "teksti": "Tarkastus kertoo nyt myös, löytyykö sivu hakukoneista ja tekoälyjen vastauksista.",
+      "linkkiteksti": "Lue lisää",
+      "url": "https://lohiai.wordpress.com/#vaihe-17"
+    }
+  ],
+  "ps": "Liitännäiset-sivulla on myös uusimmat kytkennät: Google Search Console, pilvipalvelin ja tietokanta. [Katso uusimmat kytkennät](https://lohiai.wordpress.com/liitannaiset/)."
+}
