@@ -1,0 +1,56 @@
+{
+  "id": "2026-vk51",
+  "vuosi": 2026,
+  "viikko": 51,
+  "luotu": "2026-12-14",
+  "aiherivi": "Näe kilpailijoiden hinnat ja vahvuudet rinnakkain",
+  "preheader": "Kilpailijavertailu kokoaa tarjonnan, hinnat ja vahvuudet yhteen. Agentti Sherlock seuraa muutoksia.",
+  "paajuttu": {
+    "lahdekuva": "lahde/kilpailijavertailu_facebook-1200x628.png",
+    "drive_tiedosto": "2026-12-13-kilpailijavertailu_facebook-1200x628.png",
+    "drive_id": "19v7wmsuaOkyqqxaRwA8RblWNn9Aar5FO",
+    "kuva_alt": "Piirroskuva: mies lippalakissa seisoo laiturilla tähtitaivaan alla ja osoittaa hehkuvia pylväs- ja piirakkakaavioita, hymyilevä tietopilvi vieressään. Teksti: Projekti 02 · LohiAI. Koko toimiala yhdessä näkymässä – tarjonta, hinnat ja vahvuudet rinnakkain.",
+    "ylaotsikko": "Projekti 02 · Kilpailijavertailu",
+    "otsikko": "Koko toimiala yhdessä näkymässä",
+    "ingressi": "Tällä viikolla esittelen **kilpailijavertailun**: verkkosivun, joka kokoaa toimialan toimijat samaan näkymään ja vertailee niiden tarjontaa, hinnoittelua ja vahvuuksia.",
+    "kappaleet": [
+      "Tavoitteena on **nopea kokonaiskuva markkinasta päätöksenteon tueksi**. Tekoäly kokoaa hajallaan olevan tiedon yhteen ja jäsentää sen vertailukelpoiseksi, joten ihmisen aikaa jää johtopäätöksiin.",
+      "Vertailu tehtiin [Clauden](https://claude.ai/) kanssa, ja se on julkaistu omana sivunaan. Työtä jatkaa agentti **Sherlock**, joka seuraa kilpailijoiden tuotteita, hintoja ja kampanjoita ja huomaa muutokset, kuten uuden alennuksen."
+    ],
+    "lista_otsikko": "Mitä vertailu näyttää",
+    "lista": [
+      "**Tarjonta**: mitä kukin toimija myy ja kenelle. Rinnakkain erot näkyvät heti.",
+      "**Hinnoittelu**: hintatasot samassa näkymässä, jotta oman hinnoittelun voi suhteuttaa markkinaan.",
+      "**Vahvuudet**: missä kukin kilpailija on hyvä ja mihin jää tilaa omalle erottautumiselle."
+    ],
+    "hyoty": "**Mitä hyötyä?** Kun tarjonta, hinnat ja vahvuudet ovat rinnakkain, näet nopeasti, mihin oma hinnoittelu asettuu ja missä on tilaa erottautua.",
+    "cta_teksti": "Tutustu vertailuun",
+    "cta_url": "https://lohiai.wordpress.com/projektit/kilpailijavertailu/"
+  },
+  "nostot_otsikko": "Lue lisää sivustolta",
+  "nostot": [
+    {
+      "lahdekuva": "lahde/minusta_facebook-1200x628.png",
+      "drive_tiedosto": "2026-12-12-minusta_facebook-1200x628.png",
+      "drive_id": "1d2JWh2Vi2OesRZoRxUXHQIR7UpD-E0vf",
+      "kuva_alt": "Piirroskuva: parrakas mies lippalakissa kävelee polkua kesäisellä niityllä järven yllä, hymyilevä tietopilvi vieressään. Teksti: Verkkokauppaa vuodesta 2002 – nyt opettelemassa tekoälyä Clauden kanssa.",
+      "ylaotsikko": "Minusta",
+      "otsikko": "Verkkokauppaa vuodesta 2002",
+      "teksti": "Takana on yli 20 vuotta myyntiä, markkinointia ja digipalveluita. Nyt opettelen tekoälyä Clauden kanssa.",
+      "linkkiteksti": "Lue, kuka kirjeen takana on",
+      "url": "https://lohiai.wordpress.com/minusta/"
+    },
+    {
+      "lahdekuva": "lahde/viikkokirjeet_facebook-1200x628.png",
+      "drive_tiedosto": "2026-12-04-viikkokirjeet_facebook-1200x628.png",
+      "drive_id": "1FhjtCQqej9iNIFxfuNRDTSINPWeVsOmX",
+      "kuva_alt": "Piirroskuva: mies istuu kivellä järven rannalla kahvikuppi kädessä, hymyilevä tietopilvi ohjaa ympärillä leijuvia rattaita, herätyskelloja ja kirjekuoria. Teksti: Uutiskirje valmiina joka viikko – tekoäly kokoaa sen sivuston sisällöstä.",
+      "ylaotsikko": "Projekti 13 · Viikkokirjeet",
+      "otsikko": "Uutiskirje valmiina joka viikko",
+      "teksti": "Tämänkin kirjeen teki tekoäly sivuston sisällöstä, ja sen HTML-koodi siirtyy Custobariin yhdellä painalluksella.",
+      "linkkiteksti": "Katso, miten kirje syntyy",
+      "url": "https://lohiai.wordpress.com/projektit/viikkokirjeet/"
+    }
+  ],
+  "ps": "Sherlock jatkaa myös hintavertailuagentin työtä. [Lue hintavertailuagentista](https://lohiai.wordpress.com/projektit/hintavertailuagentti/)."
+}

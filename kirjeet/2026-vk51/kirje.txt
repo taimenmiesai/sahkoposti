@@ -1,0 +1,43 @@
+LohiAI – viikkokirje 51/2026
+Näytä selaimessa: https://taimenmiesai.github.io/sahkoposti/kirjeet/2026-vk51/kirje.html
+
+PROJEKTI 02 · KILPAILIJAVERTAILU
+Koko toimiala yhdessä näkymässä
+
+Hei --first_name--! Tällä viikolla esittelen kilpailijavertailun: verkkosivun, joka kokoaa toimialan toimijat samaan näkymään ja vertailee niiden tarjontaa, hinnoittelua ja vahvuuksia.
+
+Tavoitteena on nopea kokonaiskuva markkinasta päätöksenteon tueksi. Tekoäly kokoaa hajallaan olevan tiedon yhteen ja jäsentää sen vertailukelpoiseksi, joten ihmisen aikaa jää johtopäätöksiin.
+
+Vertailu tehtiin Clauden (https://claude.ai/) kanssa, ja se on julkaistu omana sivunaan. Työtä jatkaa agentti Sherlock, joka seuraa kilpailijoiden tuotteita, hintoja ja kampanjoita ja huomaa muutokset, kuten uuden alennuksen.
+
+Mitä vertailu näyttää
+1. Tarjonta: mitä kukin toimija myy ja kenelle. Rinnakkain erot näkyvät heti.
+2. Hinnoittelu: hintatasot samassa näkymässä, jotta oman hinnoittelun voi suhteuttaa markkinaan.
+3. Vahvuudet: missä kukin kilpailija on hyvä ja mihin jää tilaa omalle erottautumiselle.
+
+Mitä hyötyä? Kun tarjonta, hinnat ja vahvuudet ovat rinnakkain, näet nopeasti, mihin oma hinnoittelu asettuu ja missä on tilaa erottautua.
+
+Tutustu vertailuun: https://lohiai.wordpress.com/projektit/kilpailijavertailu/?utm_source=uutiskirje&utm_medium=email&utm_campaign=2026-vk51
+
+----------------------------------------
+LUE LISÄÄ SIVUSTOLTA
+
+Verkkokauppaa vuodesta 2002
+Takana on yli 20 vuotta myyntiä, markkinointia ja digipalveluita. Nyt opettelen tekoälyä Clauden kanssa.
+Lue, kuka kirjeen takana on: https://lohiai.wordpress.com/minusta/?utm_source=uutiskirje&utm_medium=email&utm_campaign=2026-vk51
+
+Uutiskirje valmiina joka viikko
+Tämänkin kirjeen teki tekoäly sivuston sisällöstä, ja sen HTML-koodi siirtyy Custobariin yhdellä painalluksella.
+Katso, miten kirje syntyy: https://lohiai.wordpress.com/projektit/viikkokirjeet/?utm_source=uutiskirje&utm_medium=email&utm_campaign=2026-vk51
+
+----------------------------------------
+Mukavaa viikkoa,
+Juha
+
+P.S. Sherlock jatkaa myös hintavertailuagentin työtä. Lue hintavertailuagentista: https://lohiai.wordpress.com/projektit/hintavertailuagentti/?utm_source=uutiskirje&utm_medium=email&utm_campaign=2026-vk51.
+
+----------------------------------------
+Saat tämän viestin, koska olet tilannut LohiAI-uutiskirjeen.
+Peru tilaus: --unsubscribe_link--
+Tietosuojaseloste: CUSTOBAR_TIETOSUOJASELOSTE
+Juha Salonen · LohiAI · Vantaa · taimenmies@gmail.com
