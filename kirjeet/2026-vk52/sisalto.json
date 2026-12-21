@@ -1,0 +1,57 @@
+{
+  "id": "2026-vk52",
+  "vuosi": 2026,
+  "viikko": 52,
+  "luotu": "2026-12-21",
+  "aiherivi": "Miltä brändisi näyttää muiden silmin?",
+  "preheader": "Agentti Toni tutkii maineen, arvostelut ja kilpailijat ja kokoaa niistä raportin lähteineen.",
+  "paajuttu": {
+    "lahdekuva": "lahde/brandinhaistelija_facebook-1200x628.png",
+    "drive_tiedosto": "2026-12-19-brandinhaistelija_facebook-1200x628.png",
+    "drive_id": "1B4DAn7f27Fsa96WYEx5ZZiNo9YDHKsKT",
+    "kuva_alt": "Piirroskuva: pitkänenäinen hahmo keltaisessa takissa tutkii suurennuslasilla avoimesta kirjasta nousevia värikarttoja, logoja ja tähtiarvosteluja, hymyilevä tietopilvi yläpuolella. Teksti: Projekti 15 · LohiAI. Brändin koko kuva, ei vain brändikirja. Maine, arvostelut, kilpailijat ja ilme.",
+    "ylaotsikko": "Projekti 15 · Brändinhaistelija Toni",
+    "otsikko": "Brändin koko kuva, ei vain brändikirja",
+    "ingressi": "Brändikirja kertoo, millainen brändin pitäisi olla. Tiimin uusi tekoälyagentti, **brändinhaistelija Toni**, selvittää, millaisena se oikeasti näkyy.",
+    "kappaleet": [
+      "Toni kokoaa brändistä kokonaiskuvan: **miltä se näyttää, miten siitä puhutaan ja miten se erottuu kilpailijoista**. Tuloksena on lyhyt raportti, jossa ovat vahvuudet, heikkoudet ja suositukset siitä, mitä kannattaa mitata tarkemmin.",
+      "Inspiraationa on brändiguru Toni Lähde. Agentti on omassa käytössäni, joten julkista linkkiä siihen ei ole, mutta projektin sivulla näet, miten se työskentelee."
+    ],
+    "lista_otsikko": "Mitä Toni haistelee",
+    "lista": [
+      "**Maine**: millä sävyllä mediassa kirjoitetaan ja mitä brändihaulla löytyy ensimmäisenä.",
+      "**Arvostelut**: mitkä teemat toistuvat asiakkaiden kehuissa ja kritiikissä.",
+      "**Kilpailijat**: miten brändi näkyy ja millaisena se kuvataan muutamaan kilpailijaan verrattuna.",
+      "**Ilme**: logo, värit, kirjaisimet ja uutiskirjeet, joista syntyy pohja mainonnalle."
+    ],
+    "hyoty": "**Mitä hyötyä?** Mainonta voi puhua brändin omalla äänellä, kun pohjana on koko kuva. Hakutulokset ovat silti otanta, joten Toni kertoo aina, jos jokin osa-alue jää ohueksi.",
+    "cta_teksti": "Katso, miten Toni toimii",
+    "cta_url": "https://lohiai.wordpress.com/projektit/brandinhaistelija/"
+  },
+  "nostot_otsikko": "Lue lisää sivustolta",
+  "nostot": [
+    {
+      "lahdekuva": "lahde/blogger-mcp_facebook-1200x628.png",
+      "drive_tiedosto": "2026-12-16-blogger-mcp_facebook-1200x628.png",
+      "drive_id": "1XtPuRTA3Rkpx2lJPW3Gh3maEGQsJpYNb",
+      "kuva_alt": "Piirroskuva: mies lippalakissa istuu kannettavan ääressä ikkunan edessä, takana tähtitaivas ja järvi, hymyilevä tietopilvi vieressään. Teksti: Projekti 14 · LohiAI. Tekoäly luonnostelee, ihminen julkaisee. Varmuuskopio ennen jokaista muutosta.",
+      "ylaotsikko": "Projekti 14 · Blogger MCP -liitäntä",
+      "otsikko": "Tekoäly luonnostelee, ihminen julkaisee",
+      "teksti": "Oma liitäntä antaa tekoälyn auttaa blogissa, mutta julkaisunapin painan aina itse.",
+      "linkkiteksti": "Katso, miten turvaverkot toimivat",
+      "url": "https://lohiai.wordpress.com/projektit/blogger-mcp-liitanta/"
+    },
+    {
+      "lahdekuva": "lahde/kokoaja_rajattu.png",
+      "drive_tiedosto": "2026-12-01-kokoaja_facebook-1200x628.png",
+      "drive_id": "1BGvQkLfjlL4elTI8ba5kGMqoQJGmPCQv",
+      "kuva_alt": "Piirroskuva: reppuselkäinen mies lippalakissa vilkuttaa niittypolulla auringonlaskun aikaan, hymyilevä tietopilvi vieressään. Teksti: Projektit · Kokoaja. Kampanjapaketti yhdestä osoitteesta. Kolme tekoälyagenttia, kaikki jää tarkistettavaksi.",
+      "ylaotsikko": "Projekti 12 · Kokoaja",
+      "otsikko": "Kampanjapaketti yhdestä osoitteesta",
+      "teksti": "Kolme agenttia tekee sivuston osoitteesta kampanjarungon, Meta-mainokset ja uutiskirjeen tarkistettavaksi.",
+      "linkkiteksti": "Tutustu Kokoajaan",
+      "url": "https://lohiai.wordpress.com/projektit/kokoaja/"
+    }
+  ],
+  "ps": "Teimme myös yhden uutiskirjeen kolmeen työkaluun: Custobariin, Brevoon ja Bloomreachiin. [Katso kirjepohjat](https://lohiai.wordpress.com/projektit/sahkopostikirjepohjat/). Hyvää joulua."
+}
